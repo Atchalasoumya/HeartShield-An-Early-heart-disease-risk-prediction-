@@ -1,0 +1,33 @@
+Name: Jay kumar
+Review: Nice applications.
+--------------------
+Name: Ram Kumar
+Review: Useful for me.
+--------------------
+Name: jhon
+Review: Good features.
+--------------------
+Name: jhon
+Review: nice app.
+--------------------
+Name: jhon
+Review: nice work
+--------------------
+Name: prince
+Review: nice application .
+--------------------
+Name: rahul
+Review: Thanku
+--------------------
+Name: soumya
+Review: I like this website. It helps me to understand my risk of heart disease.
+--------------------
+Name: veeha
+Review: It is good platform to analyze the risk of heart disease.
+--------------------
+Name: soumya1
+Review: I like this platform 
+--------------------
+Name: A soumya
+Review: I like this platform very much.
+--------------------
